@@ -10,8 +10,19 @@ const config: Config = {
   ],
   presets: [nativewindPreset],
   theme: {
-    extend: {},
-  },
+  extend: {
+    colors: {
+      primary: '#F97316',
+      primaryDark: '#EA580C',
+      background: '#0F0F0F',
+      surface: '#1A1A1A',
+      surface2: '#242424',
+      textPrimary: '#F5F5F5',
+      textSecondary: '#A3A3A3',
+      border: '#2A2A2A',
+    }
+  }
+},
   plugins: [],
 };
 
